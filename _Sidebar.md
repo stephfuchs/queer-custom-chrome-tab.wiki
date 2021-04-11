@@ -1,0 +1,1 @@
+View the extension at the [**Chrome webstore**](https://chrome.google.com/webstore/detail/neuer-tab-mit-queerer-inf/dahlfajgbdjhbojakcobaagnfacemipi?hl=de&authuser=0)
